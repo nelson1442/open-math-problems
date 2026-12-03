@@ -47,3 +47,7 @@ This proof does not extend directly to unrestricted incomparability neighborhood
 ## Prescribed-spine compactness with moving demands
 
 [Consolidated paper proof](PrescribedSpineCompactness.md): the sharp crossing theorem extends to arbitrary ordinary-window reach and extra points with finite moving windows. Open finite horizons characterize feasibility under the stated decomposition. An exact-width-three example shows why not every spine admits that decomposition. [PrescribedSpineCompactness.lean](PrescribedSpineCompactness.lean) checks the abstract budget and invariant steps, not the full theorem.
+
+## Coinitial vacancies on a prescribed chain
+
+[Paper proof and obstruction](CoinitialVacancyManuscript.md): complete finite horizons characterize simultaneous coinitial vacancies on reversed blocks when exceptions have monotone interval windows and use distinct sites. The note also gives a local height test for shared rows and shows why separate per-chain tests fail. The global shared-row case and unrestricted spine selection remain open. This manuscript is not a Lean formalization.
