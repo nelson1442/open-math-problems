@@ -11,3 +11,7 @@ This proof does not extend directly to unrestricted incomparability neighborhood
 ## Checked Lean lemma
 
 [`RepresentativeFibres.lean`](RepresentativeFibres.lean) proves that an idempotent representative assignment with comparable representatives and antichain fibres gives the required partition and chain. It does **not** construct an assignment for a width-three poset and is not a proof of the conjecture. Verified with Lean 4.3.0 (`8e5cf6466061`) using `lean problems/fishbone/RepresentativeFibres.lean`.
+
+## Scattered-index block special case
+
+[Paper proof](ScatteredBlockIndices.md): a countable finite-width poset has a spine if it is partitioned into chain blocks with no greatest elements, indexed by a scattered order, and every comparison between blocks points forward. The proof uses a finite set of states at each stage of Hausdorff induction. [BlockAntichains.lean](BlockAntichains.lean) checks the finite antichain lifting step, not the entire theorem. The required block decomposition is an extra hypothesis; the general width-three question remains open.
