@@ -27,3 +27,7 @@ This proof does not extend directly to unrestricted incomparability neighborhood
 ## One infinite cap group
 
 [Paper proof](InfiniteCapCut.md): under the terminal-cut hypotheses, a width-two cap group with finite deadline sublevels can be handled by switching the spine. The note also characterizes when the original spine can reserve infinitely many slots. [CapRanks.lean](CapRanks.lean) checks the slot-rank lemma, not the complete switch theorem.
+
+## Mixed bounded and unbounded deadlines
+
+[One later chain](BoundedCapBlock.md) develops the switching argument for an arbitrary-order-type bounded cap chain. [The stronger terminal theorem](TwoLaterChains.md) removes the prescribed later-chain restriction when the bounded ideal is one chain or two mutually incomparable chains and the other deadline sublevels are finite. [TwoLaterChains.lean](TwoLaterChains.lean) checks the key comparability and tail lemmas. A general bounded cap ideal with cross-comparisons is not covered.
