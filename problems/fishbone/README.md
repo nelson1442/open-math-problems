@@ -23,3 +23,7 @@ This proof does not extend directly to unrestricted incomparability neighborhood
 ## Finite caps on the blocks
 
 [Paper proof and obstruction](FiniteCaps.md): finitely many exceptional top points can be absorbed without a condition on the cap, and infinitely many finite caps are allowed when each cap is bounded by a point of every later core. The proof also explains why one cannot always keep the original spine.
+
+## One infinite cap group
+
+[Paper proof](InfiniteCapCut.md): under the terminal-cut hypotheses, a width-two cap group with finite deadline sublevels can be handled by switching the spine. The note also characterizes when the original spine can reserve infinitely many slots. [CapRanks.lean](CapRanks.lean) checks the slot-rank lemma, not the complete switch theorem.
