@@ -43,3 +43,7 @@ This proof does not extend directly to unrestricted incomparability neighborhood
 ## Sharp crossing bound for a prescribed chain
 
 [Paper proof and sharp example](SharpBoundedCrossings.md): for a prescribed chain made of reversed blocks and two ordered chains of off-spine points, bounded by the stated one-block window hypothesis, feasible finite prefixes with an open last cut give a global partition. At most twice the accumulated extra demands need to cross any cut, and that coefficient is sharp. [SharpBoundedCrossings.lean](SharpBoundedCrossings.lean) checks the nested deletion induction, not the countable theorem or the full conjecture.
+
+## Prescribed-spine compactness with moving demands
+
+[Consolidated paper proof](PrescribedSpineCompactness.md): the sharp crossing theorem extends to arbitrary ordinary-window reach and extra points with finite moving windows. Open finite horizons characterize feasibility under the stated decomposition. An exact-width-three example shows why not every spine admits that decomposition. [PrescribedSpineCompactness.lean](PrescribedSpineCompactness.lean) checks the abstract budget and invariant steps, not the full theorem.
