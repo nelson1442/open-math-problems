@@ -74,4 +74,27 @@ theorem five_no_sixth_move : fiveFrontier 6 = [] := by decide
 theorem five_terminals_at_most_two :
     fiveTerminals.all (fun p => inversions p <= 2) = true := by decide
 
+-- Change only the last pair, firing the two outer labels of (3, 5, 6).
+def sortedVariantMoves : List (Nat × Nat) := moves.take 13 ++ [(3,6)]
+
+theorem final_pile_before_variant :
+    replay [0,0,0,0,0,0,0] (moves.take 13) = some [-3,-2,0,2,0,0,3] := by decide
+
+-- Positions in label order for the terminal word 1235647.
+def sortedVariantEnding : Positions := [-3,-2,-1,2,0,1,3]
+
+theorem sorted_variant_reaches :
+    replay [0,0,0,0,0,0,0] sortedVariantMoves = some sortedVariantEnding := by decide
+
+theorem sorted_variant_stable : stable sortedVariantEnding = true := by decide
+
+-- Delete 7 and any of 1,2,3: the resulting order is 12453.
+theorem opposite_side_deletion_unreachable :
+    fiveTerminals.contains [-2,-1,2,0,1] = false := by decide
+
+-- Delete two of 1,2,3 instead: the reachable word is 13425.
+theorem same_side_deletion_reachable :
+    replay [0,0,0,0,0] [(1,2),(3,4),(1,3),(3,5),(4,5)]
+      = some [-2,1,-1,0,2] := by decide
+
 end OddChipFiring
