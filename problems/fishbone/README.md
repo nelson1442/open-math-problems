@@ -15,3 +15,7 @@ This proof does not extend directly to unrestricted incomparability neighborhood
 ## Scattered-index block special case
 
 [Paper proof](ScatteredBlockIndices.md): a countable finite-width poset has a spine if it is partitioned into chain blocks with no greatest elements, indexed by a scattered order, and every comparison between blocks points forward. The proof uses a finite set of states at each stage of Hausdorff induction. [BlockAntichains.lean](BlockAntichains.lean) checks the finite antichain lifting step, not the entire theorem. The required block decomposition is an extra hypothesis; the general width-three question remains open.
+
+## Arbitrary countable block indices
+
+[Paper proof](DenseBlockIndices.md): the same theorem holds for **any** countable linear order of blocks, including the rationals. [DenseComparisons.lean](DenseComparisons.lean) formally checks two ingredients. The hypothesis of a forward decomposition into chains without greatest elements remains; the unrestricted width-three conjecture is still open.
