@@ -31,3 +31,7 @@ This proof does not extend directly to unrestricted incomparability neighborhood
 ## Mixed bounded and unbounded deadlines
 
 [One later chain](BoundedCapBlock.md) develops the switching argument for an arbitrary-order-type bounded cap chain. [The stronger terminal theorem](TwoLaterChains.md) removes the prescribed later-chain restriction when the bounded ideal is one chain or two mutually incomparable chains and the other deadline sublevels are finite. [TwoLaterChains.lean](TwoLaterChains.lean) checks the key comparability and tail lemmas. A general bounded cap ideal with cross-comparisons is not covered.
+
+## Single terminal cut with unbounded deadlines
+
+[Paper proof](AlternatingPivots.md): a countable width-three poset satisfying the single terminal cut hypotheses has a spine, without a finite-sublevel or cross-comparison restriction. [AlternatingPivots.lean](AlternatingPivots.lean) checks key strip and assembly lemmas. Multiple cuts, a nonterminal block, and the unrestricted conjecture are not settled by this theorem.
