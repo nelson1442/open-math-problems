@@ -35,3 +35,11 @@ This proof does not extend directly to unrestricted incomparability neighborhood
 ## Single terminal cut with unbounded deadlines
 
 [Paper proof](AlternatingPivots.md): a countable width-three poset satisfying the single terminal cut hypotheses has a spine, without a finite-sublevel or cross-comparison restriction. [AlternatingPivots.lean](AlternatingPivots.lean) checks key strip and assembly lemmas. Multiple cuts, a nonterminal block, and the unrestricted conjecture are not settled by this theorem.
+
+## Nonterminal cut with one cap group
+
+[Paper proof](NonterminalCut.md): one width-two cap group can be absorbed before an arbitrary remaining chain, under the stated deadline and incomparability hypotheses.
+
+## Sharp crossing bound for a prescribed chain
+
+[Paper proof and sharp example](SharpBoundedCrossings.md): for a prescribed chain made of reversed blocks and two ordered chains of off-spine points, bounded by the stated one-block window hypothesis, feasible finite prefixes with an open last cut give a global partition. At most twice the accumulated extra demands need to cross any cut, and that coefficient is sharp. [SharpBoundedCrossings.lean](SharpBoundedCrossings.lean) checks the nested deletion induction, not the countable theorem or the full conjecture.
