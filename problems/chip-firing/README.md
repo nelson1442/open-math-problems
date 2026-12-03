@@ -15,4 +15,10 @@ Run `python3 problems/chip-firing/enumerate.py 3 5 7 9` from the repository root
 | 7 | 1,699 | 54 | 3 |
 | 9 | 84,793 | 232 | 4 |
 
-These reproduce published small cases, not the general conjecture. Next: test whether an inversion can be charged injectively to an occupied position on one side of zero.
+These reproduce published small cases, not the general conjecture.
+
+## A checked obstruction to deleting two labels
+
+[DeletionWitness.lean](DeletionWitness.lean) checks that seven chips can end in the order `1236547`. The labels 4, 5 and 6 make a decreasing triple and account for all three inversions. Removing any of them loses at least two inversions. Removing two labels outside the triple leaves three, which no legal five-chip ending attains. The file also checks the exhaustive finite five-chip calculation: no legal run takes a sixth step, and no terminal state has more than two inversions.
+
+Run `lean problems/chip-firing/DeletionWitness.lean` with Lean 4.3.0. This disproves a proposed induction for arbitrary terminal words, **not** the inversion conjecture. The final firing in this witness uses labels 3 and 5 from the pile (3, 5, 6). It does not rule out trying deletion only after firing the outer pair of the final pile, which leaves those three labels in order.
