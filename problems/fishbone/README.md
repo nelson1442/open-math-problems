@@ -19,3 +19,7 @@ This proof does not extend directly to unrestricted incomparability neighborhood
 ## Arbitrary countable block indices
 
 [Paper proof](DenseBlockIndices.md): the same theorem holds for **any** countable linear order of blocks, including the rationals. [DenseComparisons.lean](DenseComparisons.lean) formally checks two ingredients. The hypothesis of a forward decomposition into chains without greatest elements remains; the unrestricted width-three conjecture is still open.
+
+## Finite caps on the blocks
+
+[Paper proof and obstruction](FiniteCaps.md): finitely many exceptional top points can be absorbed without a condition on the cap, and infinitely many finite caps are allowed when each cap is bounded by a point of every later core. The proof also explains why one cannot always keep the original spine.
