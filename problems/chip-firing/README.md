@@ -22,3 +22,9 @@ These reproduce published small cases, not the general conjecture.
 [DeletionWitness.lean](DeletionWitness.lean) checks that seven chips can end in the order `1236547`. The labels 4, 5 and 6 make a decreasing triple and account for all three inversions. Removing any of them loses at least two inversions. Removing two labels outside the triple leaves three, which no legal five-chip ending attains. The file also checks the exhaustive finite five-chip calculation: no legal run takes a sixth step, and no terminal state has more than two inversions.
 
 Run `lean problems/chip-firing/DeletionWitness.lean` with Lean 4.3.0. This disproves a proposed induction for arbitrary terminal words, **not** the inversion conjecture. The final firing in this witness uses labels 3 and 5 from the pile (3, 5, 6). It does not rule out trying deletion only after firing the outer pair of the final pile, which leaves those three labels in order.
+
+## The narrower deletion question
+
+In a run’s last triple, fire its smallest and largest labels to leave those three labels in sorted order. Can we always delete two labels involved in no inversion and realize the resulting relative order with two fewer chips? The generic counterexample above does not answer this question.
+
+Run `node problems/chip-firing/check-sorted-deletion.cjs` for the exhaustive nine- and eleven-chip check. At eleven chips it finds 819 terminal words and a maximum of five inversions. Across 1,097 penultimate states, the sorted final choice yields 260 distinct words, all of which admit the narrower deletion to a reachable nine-chip ending. These are finite computational checks, not a Lean proof of the general deletion claim.
