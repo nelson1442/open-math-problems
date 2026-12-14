@@ -1,5 +1,7 @@
 # Erdős #124: distinct powers above a positive cutoff
 
+> **Paused research.** No all-cutoffs proof is claimed.
+
 **Status: open.** This project studies the subcase with bases 3, 4, 10, and 11. The general positive-cutoff question is broader. The exponent-zero result does not settle it.
 
 - [Problem statement](https://www.erdosproblems.com/124)

@@ -1,5 +1,7 @@
 # Odd labelled chip-firing: maximum inversions
 
+> **Historical notes.** The status statements below predate the full [odd inversion Lean result](../../results/odd-chip-firing.md).
+
 **Status: open in the checked literature.** With 2m+1 distinct labels at zero, choose any two chips sharing a position. Move the smaller label left and the larger right. [Hopkins, McConville, and Propp, Conjecture 27](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v24i3p13/pdf/#page=17) asks whether the largest number of inversions among terminal permutations is m.
 
 The lower bound is known: leave the smallest label at zero and stabilize the other 2m chips. The even sorting theorem puts those chips in order on both sides, leaving exactly m inversions involving the smallest chip. The open direction is the upper bound.

@@ -1,5 +1,7 @@
 # The width-three fishbone conjecture
 
+> **Historical notes.** The status statements below predate the full [finite-width Lean result](../../results/fishbone.md).
+
 **Status: open at width three.** Can every width-three poset be partitioned into antichains with a single chain visiting every part? See [Hollom and Shaw, Conjecture 4.3](https://arxiv.org/pdf/2511.13709#page=11) and [Hollom's distinction from the disproved unrestricted conjecture](https://arxiv.org/pdf/2411.16844).
 
 ## Starting argument (known special case)
