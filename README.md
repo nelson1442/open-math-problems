@@ -8,4 +8,4 @@ A working notebook for three conjectures. Finite checks and partial results are 
 | [Width-three fishbone conjecture](problems/fishbone/) | Open; compactness handles a restricted class |
 | [Odd labelled chip-firing](problems/chip-firing/) | Open; published small cases independently reproduced |
 
-For a completed result, the problem folder will contain the statement, proof, reproducibility instructions and, when available, the checked Lean formalization. No complete proof is claimed here yet.
+
